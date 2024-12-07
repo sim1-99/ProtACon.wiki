@@ -10,8 +10,8 @@ Here is where you can configure the thresholding operations that are performed t
 
 All the values of attention in each attention matrix from the model that are below the cutoff are set to zero. This operation is made to filter out "noisy" attention that may hide some patterns. In particular, attention alignment increases significantly after this thresholding. The two images below represent the same attention matrix, respectively with a threshold of 0 and 0.1.
 
-![6NJC_0.0](https://github.com/user-attachments/assets/cbf70bc4-528b-4751-8867-65f4bb92a405)
-![6NJC_0.1](https://github.com/user-attachments/assets/c36fac8a-f6a9-4da3-bfdd-9feac30e6c2f)
+![6NJC_0.0](https://github.com/user-attachments/assets/314ced54-f7ce-4003-8a27-a0cc56b78c69)
+![6NJC_0.1](https://github.com/user-attachments/assets/cbbed6ca-392e-4d8e-91ba-c8cada99f322)
 
 ***
 
@@ -24,7 +24,7 @@ These parameters set the definition of "contact" between parameters in the run. 
 
 If even one of those requirements is not satisfied, then a zero is assigned in the binary contact map (see image below).
 
-![6NJC_proximity_map](https://github.com/user-attachments/assets/b13ee2cf-86bc-4440-a258-01a7c8b34d79)
+![6NJC_proximity_map](https://github.com/user-attachments/assets/76f5a05a-26d3-44e6-859a-6ecfcaf92298)
 ![6NJC_binary_contact_map](https://github.com/user-attachments/assets/7d2fd875-4386-4749-8ab7-7b4e70c1659b)
 
 ## Paths
