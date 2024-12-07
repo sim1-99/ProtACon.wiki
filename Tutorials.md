@@ -24,7 +24,7 @@ These parameters set the definition of "contact" between parameters in the run. 
 
 If even one of those requirements is not satisfied, then a zero is assigned in the binary contact map (see image below).
 
-![6NJC_proximity_map](https://github.com/user-attachments/assets/76f5a05a-26d3-44e6-859a-6ecfcaf92298)
+![6NJC_proximity_map](https://github.com/user-attachments/assets/9010dadc-cb29-4ba9-b06b-dd3179ebdfc0)
 ![6NJC_binary_contact_map](https://github.com/user-attachments/assets/7d2fd875-4386-4749-8ab7-7b4e70c1659b)
 
 ## Paths
