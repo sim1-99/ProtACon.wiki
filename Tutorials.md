@@ -10,8 +10,8 @@ Here is where you can configure the thresholding operations that are performed t
 
 All the values of attention in each attention matrix from the model that are below the cutoff are set to zero. This operation is made to filter out "noisy" attention that may hide some patterns. In particular, attention alignment increases significantly after this thresholding. The two images below represent the same attention matrix, respectively with a threshold of 0 and 0.1.
 
-![6NJC_0.0](https://github.com/user-attachments/assets/df9b5f1d-98f0-45a1-97f9-13dfd0747794)
-![6NJC_0.1](https://github.com/user-attachments/assets/66beba46-f7cc-492f-a488-a38f3fd56a06)
+![6NJC_0.0](https://github.com/user-attachments/assets/cbf70bc4-528b-4751-8867-65f4bb92a405)
+![6NJC_0.1](https://github.com/user-attachments/assets/c36fac8a-f6a9-4da3-bfdd-9feac30e6c2f)
 
 ***
 
@@ -24,12 +24,14 @@ These parameters set the definition of "contact" between parameters in the run. 
 
 If even one of those requirements is not satisfied, then a zero is assigned in the binary contact map (see image below).
 
-![6NJC_proximity_map](https://github.com/user-attachments/assets/77d96177-870b-47bc-9f2a-8fa251efe017)
+![6NJC_proximity_map](https://github.com/user-attachments/assets/b13ee2cf-86bc-4440-a258-01a7c8b34d79)
 ![6NJC_binary_contact_map](https://github.com/user-attachments/assets/7d2fd875-4386-4749-8ab7-7b4e70c1659b)
 
 ## Paths
 
 The options PDB_FOLDER (default: pdb_files), FILES (default: files) and PLOTS (default: plots) set the folders where to store the PDB files of the proteins analyzed, the csv and other files, and the plots generated during the run, respectively. The folders indicated are created if they don't exist.
+
+Find the complete description of the files that are downloaded during the run at the [home page](https://github.com/sim1-99/ProtACon/wiki) of this wiki.
 
 ## Proteins
 
