@@ -30,43 +30,43 @@ Being **1HPV** the PDB code of an example protein, the following files are saved
 
   > The attention matrices from each head of the last layer (whose head n.14 is the one that specializes in detecting contacts between residues).
 
-  ![1HPV_att_layer_30](https://github.com/user-attachments/assets/f6b28dff-e476-4502-a93e-62fca8261a1c)
+  ![1HPV_att_layer_30](https://github.com/user-attachments/assets/50ea8306-6883-430a-abd9-83d1ecd38e29)
 
 - **1HPV_att_layer_avg.png**
 
   > The averages of the attention matrices independently computed for each layer.
 
-  ![1HPV_att_layer_avg](https://github.com/user-attachments/assets/0c242e4c-aa05-46cc-a696-03334269fc44)
+  ![1HPV_att_layer_avg](https://github.com/user-attachments/assets/f558c64a-9c9d-4558-be53-0fe7f8306a4b)
 
 - **1HPV_att_model_avg.png**
 
   > The average of the layer attention averages, relative to the whole model.
 
-  ![1HPV_att_model_avg](https://github.com/user-attachments/assets/e33185b0-03bf-407d-865b-33beca162449)
+  ![1HPV_att_model_avg](https://github.com/user-attachments/assets/cf88d7a8-0f59-45a7-a4ed-f3c50a3d35fc)
 
 - **1HPV_att_to_aa.png**
 
   > The heatmaps of the total attention given to each amino acid.
 
-  ![1HPV_att_to_aa](https://github.com/user-attachments/assets/a2e3d9ab-e727-45f1-b224-8df2479e0c5d)
+  ![1HPV_att_to_aa](https://github.com/user-attachments/assets/2b404093-119f-44aa-9e13-d39e7f24a5c5)
 
 - **1HPV_att_sim.png**
 
   > The heatmap of the attention similarity between each couple of amino acids.
 
-  ![1HPV_att_sim](https://github.com/user-attachments/assets/c9b3e1b1-cd37-43f6-9e6e-bcbe9c8b60d0)
+  ![1HPV_att_sim](https://github.com/user-attachments/assets/60e94bc2-3fc3-4f0e-b05c-3f22d5e15325)
 
 - **1HPV_att_align_heads.png**
 
   > The heatmap of the attention alignment of each head.
 
-  ![1HPV_att_align_heads](https://github.com/user-attachments/assets/994e5316-2cc0-4d67-b9c3-59eb80514d08)
+  ![1HPV_att_align_heads](https://github.com/user-attachments/assets/5e6101ae-ace1-438c-877d-250d7b511b56)
 
 - **1HPV_att_align_layers.png**
 
   > The bar plot of the attention alignment of each layer.
 
-  ![1HPV_att_align_layers](https://github.com/user-attachments/assets/07829940-ea9b-43cb-af27-e32067896bcb)
+  ![1HPV_att_align_layers](https://github.com/user-attachments/assets/14dd1584-a79c-4517-94b4-8d1b7abc75e2)
 
 ## `on_set` output
 
