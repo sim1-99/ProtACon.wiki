@@ -37,9 +37,7 @@ The options in this section select the set of proteins to analyze during the exe
 
 - PROTEIN_CODES (default is blank)
 
-  Here you can type the PDB codes corresponding to the proteins you want in your analysis. The entries have to be separated with one blank space.
-  > [!IMPORTANT]
-  > This option must be empty if you want to make a search through [RCSB Search API](https://search.rcsb.org/#search-api). In other words, if PROTEIN_CODES is not empty, the following options will be just skipped, and no API search will be performed.
+  Here you can type the PDB codes corresponding to the proteins you want in your analysis. The entries have to be separated with one blank space. Please note that this option must be empty if you want to make a search through [RCSB Search API](https://search.rcsb.org/#search-api). In other words, if PROTEIN_CODES is not empty, the following options will be just skipped, and no API search will be performed.
 
 - MIN_LENGTH (default: 15) and MAX_LENGTH (default: 300)
 
